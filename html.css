@@ -1,0 +1,16 @@
+.gallery figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .caption {
+    margin-top: 8px;
+    font-style: italic;
+    font-size: 1rem;
+    color: #ff6680;
+    user-select: none;
+    max-width: 220px;
+  }
+  
